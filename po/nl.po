@@ -1,10 +1,11 @@
 # Dutch translation of multilight.henrik68. GPL-3.
+# Partly based on the translation by Heimen Stoffels (Vistaus), GitHub PR #1.
 msgid ""
 msgstr ""
 "Project-Id-Version: multilight.henrik68\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-13 09:21+0200\n"
-"PO-Revision-Date: 2026-11-13 09:21+0200\n"
+"PO-Revision-Date: 2026-12-13 12:00+0100\n"
 "Last-Translator: Henrik Christiansen\n"
 "Language-Team: Dutch\n"
 "Language: nl\n"
@@ -19,9 +20,9 @@ msgid ""
 "System Settings, then come back. If it still does not work, restart the "
 "phone."
 msgstr ""
-"Multi-light heeft toegang tot de camera nodig om de zaklamp te schakelen. "
-"Sta dit toe in Systeeminstellingen en kom dan terug. Werkt het nog steeds "
-"niet, herstart dan de telefoon."
+"Multi-light heeft toegang tot de camera nodig om de zaklamp aan en uit te "
+"zetten. Open hiervoor het appbevoegdhedenpaneel in de systeeminstellingen en "
+"kom dan terug. Als de app daarna nog niet werkt, herstart dan de telefoon."
 
 #: qml/Main.qml:143
 msgid "Open settings"
@@ -39,7 +40,7 @@ msgstr "UIT"
 #. TRANSLATORS: %1 = blinks per second, shown under ON/OFF
 #: qml/Main.qml:174
 msgid "blink %1/s"
-msgstr "knipperen %1/s"
+msgstr "%1/sec. knipperen"
 
 #: qml/Main.qml:189
 msgid "Stop SOS"
@@ -51,7 +52,7 @@ msgstr "SOS"
 
 #: qml/Main.qml:198
 msgid "Screen light"
-msgstr "Schermlicht"
+msgstr "Schermlamp"
 
 #. TRANSLATORS: %1 = number of blinks per second
 #: qml/Main.qml:213
